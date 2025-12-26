@@ -1,0 +1,33 @@
+{
+  "name": "cookie-camera-capture",
+  "version": "1.0.0",
+  "description": "Web app that captures selfies and cookies",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "pm2:start": "pm2 start server.js --name cookie-capture",
+    "pm2:stop": "pm2 stop cookie-capture",
+    "pm2:restart": "pm2 restart cookie-capture",
+    "pm2:delete": "pm2 delete cookie-capture",
+    "pm2:logs": "pm2 logs cookie-capture",
+    "pm2:status": "pm2 status"
+  },
+  "keywords": [
+    "camera",
+    "selfie",
+    "cookies",
+    "capture"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "pm2": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
